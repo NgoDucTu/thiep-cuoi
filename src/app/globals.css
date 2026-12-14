@@ -360,3 +360,37 @@ body { font-weight: 400; }
 .amp-line { display: flex; align-items: center; gap: 0.7rem; font-family: var(--serif); font-style: italic; font-size: 1.2rem; color: var(--gold); }
 .amp-line::before, .amp-line::after { content: ""; width: 48px; height: 1px; background: linear-gradient(90deg, transparent, var(--gold)); }
 .amp-line::after { transform: scaleX(-1); }
+
+/* =================== Chữ nội dung dễ đọc: sans đứng, tương phản cao =================== */
+:root { --muted: #664a42; --gold-text: #9c7740; }
+/* Chữ nhỏ in hoa → sans, đậm vừa, giãn chữ ít */
+.caps, .eyebrow, .event-side, .event-when, .event-place, .cd-label, .families h4, .cover-invite, .ticket-eyebrow, .ticket-stub, .btn {
+  font-family: var(--sans);
+}
+.eyebrow { color: var(--gold-text); font-weight: 500; font-size: 0.7rem; letter-spacing: 0.22em; }
+.sec-head-light .eyebrow, .hero .eyebrow, .event-side { color: #f0d9ae; }
+.caps { font-weight: 500; font-size: 0.8rem; letter-spacing: 0.05em; color: var(--ink); line-height: 1.6; }
+.families h4 { font-weight: 600; letter-spacing: 0.12em; font-size: 0.78rem; }
+.cover-invite { font-weight: 500; letter-spacing: 0.12em; }
+.btn { font-weight: 500; letter-spacing: 0.08em; font-size: 0.85rem; }
+.btn-light { font-weight: 600; }
+/* Đoạn văn → sans đứng */
+.sec-text, .footer-text, .families, .families .addr, .event-lunar, .event-addr, .muted {
+  font-family: var(--sans); font-style: normal;
+}
+.sec-text { color: var(--muted); font-size: 0.95rem; line-height: 1.7; }
+.footer-text { font-size: 0.95rem; line-height: 1.75; color: #fbeee0; }
+.families { font-size: 0.9rem; line-height: 1.6; }
+.families .addr { color: var(--muted); font-size: 0.82rem; }
+.event-when { font-size: 0.8rem; font-weight: 500; letter-spacing: 0.06em; }
+.event-when > span:first-child { font-family: var(--serif); font-size: 1.15rem; }
+.event-date small { font-family: var(--sans); font-weight: 500; }
+.event-lunar { font-size: 0.82rem; opacity: 0.9; }
+.event-place { font-weight: 600; font-size: 1rem; letter-spacing: 0.08em; }
+.event-addr { font-size: 0.85rem; }
+.event-side { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.2em; }
+.cd-label { font-weight: 500; }
+.ticket-eyebrow { font-weight: 500; letter-spacing: 0.12em; }
+.big-date { font-family: var(--sans); font-weight: 500; font-size: 1.1rem; }
+.full-names { font-size: 1.1rem; }
+.event-date b { font-family: var(--serif); }
