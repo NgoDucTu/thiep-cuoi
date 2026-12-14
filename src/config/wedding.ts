@@ -19,10 +19,10 @@ export const wedding = {
 
   bride: {
     shortName: "Thanh Hải",
-    fullName: "Nguyễn Thanh Hải", // TODO: kiểm tra họ tên đầy đủ
+    fullName: "Nguyễn Thị Thanh Hải",
     father: "Ông Nguyễn Văn Cận",
     mother: "Bà Nguyễn Thị Toan",
-    address: "", // TODO: địa chỉ nhà gái (để trống thì không hiện)
+    address: "Số 6 Trung Lương, Hiền Lương, Nội Bài, TP. Hà Nội",
     photo: "/images/bride.webp",
     intro: "",
   },
