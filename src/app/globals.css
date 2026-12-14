@@ -196,6 +196,7 @@ img { display: block; max-width: 100%; }
 .event-side { font-family: var(--serif); font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: #f4dfc4; }
 .event-when { font-family: var(--serif); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.05em; margin-top: 0.3rem; }
 .event-date { font-family: var(--serif); font-size: 1.4rem; font-weight: 600; letter-spacing: 0.08em; color: #fff; border-top: 1px solid rgba(244, 223, 196, 0.6); border-bottom: 1px solid rgba(244, 223, 196, 0.6); padding: 0.1rem 1rem; margin: 0.4rem 0; }
+.event-lunar { font-family: var(--serif); font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.04em; opacity: 0.85; }
 .pin { color: #fff; margin-top: 0.4rem; }
 .event-place { font-family: var(--serif); font-size: 1.2rem; color: #fff; }
 .event-addr { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.04em; opacity: 0.9; margin-bottom: 0.8rem; max-width: 320px; }

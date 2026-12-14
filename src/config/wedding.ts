@@ -10,57 +10,53 @@ export const wedding = {
   groom: {
     shortName: "Đức Tú",
     fullName: "Ngô Đức Tú",
-    father: "Ông ...", // TODO
-    mother: "Bà ...", // TODO
-    address: "...", // TODO
+    father: "Ông Ngô Văn Thuần",
+    mother: "Bà Dương Thị Luỹ",
+    address: "Số 75 Đường 35, Thôn Phú Thượng, Xã Kim Anh, TP. Hà Nội",
     photo: "/images/groom.webp",
-    intro: "", // TODO: vài dòng giới thiệu (tuỳ chọn)
+    intro: "",
   },
 
   bride: {
     shortName: "Thanh Hải",
-    fullName: "... Thanh Hải", // TODO
-    father: "Ông ...", // TODO
-    mother: "Bà ...", // TODO
-    address: "...", // TODO
+    fullName: "Nguyễn Thanh Hải", // TODO: kiểm tra họ tên đầy đủ
+    father: "Ông Nguyễn Văn Cận",
+    mother: "Bà Nguyễn Thị Toan",
+    address: "", // TODO: địa chỉ nhà gái (để trống thì không hiện)
     photo: "/images/bride.webp",
     intro: "",
   },
 
-  // Mốc chính dùng cho countdown (giờ VN)
-  weddingDate: "2027-01-01T11:00:00+07:00", // TODO
-  lunarDate: "Tức ngày ... tháng ... năm Bính Ngọ", // TODO
+  // Mốc chính: countdown, lịch tháng (trái tim), vé "Save our date" (giờ VN)
+  weddingDate: "2026-12-27T11:30:00+07:00",
+  lunarDate: "Tức ngày 19 tháng 11 năm Bính Ngọ",
 
-  quote: "Hai trái tim, một hành trình.",
+  quote: "Rất hân hạnh được đón tiếp!",
 
-  // Các lễ: ăn hỏi / vu quy / thành hôn / tiệc cưới — thêm bớt tuỳ ý
+  // Các lễ — thêm bớt tuỳ ý. mapUrl: dán link Google Maps để nút "Xem bản đồ" chỉ đúng vị trí
+  // (để "" thì tìm theo address)
   events: [
     {
-      title: "Lễ Vu Quy",
-      side: "Nhà gái",
-      time: "09:00",
-      date: "2027-01-01", // TODO
-      place: "Tư gia nhà gái", // TODO
-      address: "...", // TODO: địa chỉ đầy đủ để hiện bản đồ
+      title: "Bữa Cơm Thân Mật",
+      side: "Nhà trai",
+      time: "15:30",
+      date: "2026-12-26",
+      lunar: "Tức ngày 18 tháng 11 năm Bính Ngọ",
+      place: "Tư gia nhà trai",
+      address: "Số 75 Đường 35, Thôn Phú Thượng, Xã Kim Anh, TP. Hà Nội",
+      mapUrl: "",
     },
     {
       title: "Lễ Thành Hôn",
       side: "Nhà trai",
-      time: "11:00",
-      date: "2027-01-01", // TODO
-      place: "Tư gia nhà trai", // TODO
-      address: "...", // TODO
-    },
-    {
-      title: "Tiệc Cưới",
-      side: "",
-      time: "17:30",
-      date: "2027-01-01", // TODO
-      place: "Nhà hàng ...", // TODO
-      address: "...", // TODO
+      time: "11:30",
+      date: "2026-12-27",
+      lunar: "Tức ngày 19 tháng 11 năm Bính Ngọ",
+      place: "Tư gia nhà trai",
+      address: "Số 75 Đường 35, Thôn Phú Thượng, Xã Kim Anh, TP. Hà Nội",
+      mapUrl: "",
     },
   ],
-
   images: {
     cover: "/images/cover.webp", // ảnh nền đầu trang (dọc)
     envelope: ["/images/envelope-1.webp", "/images/envelope-2.webp"], // 2 ảnh polaroid trên phong bì

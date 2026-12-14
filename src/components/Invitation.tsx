@@ -80,13 +80,13 @@ export default function Invitation({ guest }: { guest: Guest | null }) {
             <h4>Nhà trai</h4>
             <p>{groom.father}</p>
             <p>{groom.mother}</p>
-            <p className="addr">{groom.address}</p>
+            {groom.address && <p className="addr">{groom.address}</p>}
           </div>
           <div>
             <h4>Nhà gái</h4>
             <p>{bride.father}</p>
             <p>{bride.mother}</p>
-            <p className="addr">{bride.address}</p>
+            {bride.address && <p className="addr">{bride.address}</p>}
           </div>
         </div>
 
@@ -119,6 +119,7 @@ export default function Invitation({ guest }: { guest: Guest | null }) {
                 Được tổ chức vào lúc <b>{ev.time}</b> - {parseDate(ev.date).weekday}
               </p>
               <p className="event-date">{dot(ev.date)}</p>
+              {ev.lunar && <p className="event-lunar">({ev.lunar})</p>}
               <span className="pin" aria-hidden>
                 <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
                   <path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z" />
@@ -126,7 +127,7 @@ export default function Invitation({ guest }: { guest: Guest | null }) {
               </span>
               <p className="event-place">{ev.place}</p>
               <p className="event-addr">{ev.address}</p>
-              <a className="btn btn-light" href={mapDirections(ev.address)} target="_blank" rel="noreferrer">
+              <a className="btn btn-light" href={ev.mapUrl || mapDirections(ev.address)} target="_blank" rel="noreferrer">
                 Xem bản đồ
               </a>
             </div>
