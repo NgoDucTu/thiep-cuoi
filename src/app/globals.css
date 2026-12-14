@@ -125,13 +125,13 @@ img { display: block; max-width: 100%; }
 .cover-guest { font-size: 2.3rem; margin: 0.1rem 0 1.1rem; }
 
 /* ---------- Hero ---------- */
-.hero { position: relative; height: 100svh; min-height: 560px; max-height: 920px; display: grid; place-items: end center; text-align: center; color: #fff; }
+.hero { position: relative; aspect-ratio: 4 / 5; max-height: 100svh; width: 100%; display: grid; place-items: end center; text-align: center; color: #fff; }
 .hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.hero-overlay { position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(0,0,0,0) 45%, rgba(86, 11, 23, 0.78)); }
-.hero-content { position: relative; padding: 0 1.5rem 4rem; animation: fadeUp 1.4s 0.3s ease both; }
+.hero-overlay { position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(0,0,0,0) 50%, rgba(86, 11, 23, 0.82)); }
+.hero-content { position: relative; padding: 0 1.5rem 2.2rem; animation: fadeUp 1.4s 0.3s ease both; }
 .hero .eyebrow { color: #f4dfc4; }
 .hero .names, .footer-names { display: flex; flex-direction: column; align-items: center; }
-.hero .names { color: #fff; font-size: 3.6rem; margin: 0.4rem 0; line-height: 1; text-shadow: 0 2px 14px rgba(0, 0, 0, 0.25); }
+.hero .names { color: #fff; font-size: 3.1rem; margin: 0.4rem 0; line-height: 1; text-shadow: 0 2px 14px rgba(0, 0, 0, 0.25); }
 .hero .names .amp, .footer-names .amp { font-size: 0.6em; margin: 0.1em 0; }
 .hero-content .eyebrow, .hero-date { text-shadow: 0 1px 8px rgba(0, 0, 0, 0.35); }
 .hero .amp { color: #f4dfc4; }

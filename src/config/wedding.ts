@@ -58,7 +58,7 @@ export const wedding = {
     },
   ],
   images: {
-    cover: "/images/cover.webp", // ảnh nền đầu trang (dọc)
+    cover: "/images/hero.webp", // ảnh đầu trang (ngang, hiện khung 4:5 — cắt 2 bên)
     envelope: ["/images/envelope-1.webp", "/images/envelope-2.webp"], // 2 ảnh polaroid trên phong bì
     calendar: "/images/calendar.webp", // ảnh polaroid cạnh lịch
     og: "/images/og.jpg", // ảnh nền preview Zalo/Facebook (1200x630)
