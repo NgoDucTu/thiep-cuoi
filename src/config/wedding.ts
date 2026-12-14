@@ -37,9 +37,6 @@ export const wedding = {
   copy: {
     ticket: "Mình cưới nhau nhé!",
     heroTagline: "Từ hai người lạ thành người thương, từ người thương thành người nhà.",
-    introTitle: "Chuyện của tụi mình",
-    introText:
-      "Có những người đi ngang qua đời nhau, và có những người ở lại. Tụi mình đã chọn ở lại — và mong ngày vui ấy có bạn cùng chứng kiến.",
     calendarCaption: "Ngày ta về một nhà",
     countdownTitle: "Sắp được gọi nhau là vợ chồng",
     eventsTitle: "Hẹn bạn ở đây nhé",
@@ -49,9 +46,6 @@ export const wedding = {
     rsvpText: "Một cái gật đầu của bạn giúp nhà mình chuẩn bị chu đáo hơn — từ chỗ ngồi đến phần cơm.",
     wishTitle: "Gửi đôi lời thương",
     wishText: "Lời chúc của bạn sẽ được tụi mình giữ lại, đọc lại vào mỗi dịp kỷ niệm.",
-    giftTitle: "Hộp mừng hạnh phúc",
-    giftText:
-      "Với những người thân yêu ở xa, chưa thể đến chung vui, hoặc muốn gửi quà mừng thuận tiện hơn, tụi mình xin phép để lại thông tin bên dưới.",
     thanksTitle: "Cảm ơn bạn!",
     thanksText:
       "Sự hiện diện của quý khách là niềm vinh hạnh cho gia đình chúng tôi. Cảm ơn bạn đã dành tình cảm và thời gian quý giá để cùng chia sẻ niềm hạnh phúc trong ngày trọng đại này.",
@@ -118,24 +112,6 @@ export const wedding = {
   music: "/music/canon-in-d.mp3",
   // Bản quyền CC BY-SA 4.0 — bắt buộc ghi nguồn (hiện ở cuối thiệp)
   musicCredit: "Nhạc nền: Canon in D (Pachelbel) — guitar: Aitua, CC BY-SA 4.0",
-
-  // Hộp mừng cưới — mã ngân hàng theo VietQR (VCB, TCB, MB, ACB, BIDV, ICB...)
-  gifts: [
-    {
-      label: "Mừng cưới chú rể",
-      bankId: "", // TODO vd "VCB"
-      bankName: "", // TODO vd "Vietcombank"
-      accountNo: "", // TODO
-      accountName: "NGO DUC TU",
-    },
-    {
-      label: "Mừng cưới cô dâu",
-      bankId: "",
-      bankName: "",
-      accountNo: "",
-      accountName: "", // TODO
-    },
-  ],
 };
 
 export type WeddingEvent = (typeof wedding.events)[number];

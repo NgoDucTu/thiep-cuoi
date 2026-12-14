@@ -188,13 +188,6 @@ img { display: block; max-width: 100%; }
 .wish-msg { white-space: pre-line; }
 .wish-name { margin-top: 0.4rem; font-family: var(--serif); font-style: italic; color: var(--red); font-size: 0.9rem; }
 
-/* ---------- Mừng cưới ---------- */
-.gift-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 1rem; }
-.gift { padding: 1.4rem 1rem; border: 1px solid var(--red-soft); border-radius: 14px; background: #fff; display: flex; flex-direction: column; align-items: center; gap: 0.2rem; }
-.qr { width: 190px; height: 190px; object-fit: contain; margin: 0.8rem 0; }
-.gift-bank { font-weight: 500; }
-.gift-acc { font-family: var(--serif); font-size: 1.25rem; color: var(--red); letter-spacing: 0.05em; }
-.gift .btn { margin-top: 0.8rem; }
 
 /* ---------- Footer ---------- */
 .footer .amp { color: #f4dfc4; }
@@ -272,10 +265,8 @@ img { display: block; max-width: 100%; }
 .hero-frame::after { bottom: -5px; right: -5px; border-left: 0; border-top: 0; }
 
 /* Câu chuyện */
-.intro { padding: 3rem 1.8rem 2.8rem; text-align: center; }
+.intro { padding: 2.6rem 1.8rem; text-align: center; }
 .intro-tagline { font-family: var(--serif); font-style: italic; font-size: 1.15rem; line-height: 1.6; color: var(--red); max-width: 360px; margin: 0 auto; }
-.intro-title { font-size: 2.2rem; }
-.intro-text { font-size: 0.92rem; color: var(--muted); line-height: 1.8; max-width: 380px; margin: 0.4rem auto 0; }
 
 /* Lời mời */
 .couple-names { display: flex; flex-direction: column; align-items: center; margin: 1.8rem 0 2rem; font-family: var(--serif); font-weight: 400; text-transform: uppercase; letter-spacing: 0.14em; font-size: 1.55rem; color: var(--ink); line-height: 1.1; }

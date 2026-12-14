@@ -16,7 +16,3 @@ export const mapEmbed = (addr: string) =>
 export const mapDirections = (addr: string) =>
   `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(addr)}`;
 
-export const vietQr = (bankId: string, accountNo: string, accountName: string, note: string) =>
-  `https://img.vietqr.io/image/${bankId}-${accountNo}-compact2.png?accountName=${encodeURIComponent(
-    accountName,
-  )}&addInfo=${encodeURIComponent(note)}`;

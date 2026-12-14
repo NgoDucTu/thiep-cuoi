@@ -7,9 +7,8 @@ import Countdown from "./Countdown";
 import Gallery from "./Gallery";
 import RsvpForm from "./RsvpForm";
 import Wishes from "./Wishes";
-import GiftBox from "./GiftBox";
 import Photo from "./Photo";
-import { Flourish, Seal, SectionHead } from "./Ornament";
+import { Seal, SectionHead } from "./Ornament";
 
 const dot = (iso: string) => {
   const { d, m, y } = parseDate(iso);
@@ -42,9 +41,6 @@ export default function Invitation({ guest }: { guest: Guest | null }) {
       {/* CÂU CHUYỆN */}
       <section className="intro reveal">
         <p className="intro-tagline">“{copy.heroTagline}”</p>
-        <Flourish />
-        <h2 className="script intro-title">{copy.introTitle}</h2>
-        <p className="intro-text">{copy.introText}</p>
       </section>
 
       {/* LỊCH */}
@@ -167,11 +163,6 @@ export default function Invitation({ guest }: { guest: Guest | null }) {
         <Wishes defaultName={guest?.name ?? ""} slug={slug} />
       </section>
 
-      {/* MỪNG CƯỚI */}
-      <section className="section reveal">
-        <SectionHead eyebrow="Gift box" title={copy.giftTitle} text={copy.giftText} />
-        <GiftBox gifts={wedding.gifts} note={`Mung cuoi ${groom.shortName} ${bride.shortName}`} />
-      </section>
 
       <footer className="footer">
         <Seal className="seal-footer" />
