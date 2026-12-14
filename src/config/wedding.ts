@@ -33,6 +33,31 @@ export const wedding = {
 
   quote: "Rất hân hạnh được đón tiếp!",
 
+  // Câu chữ trên thiệp — sửa thoải mái
+  copy: {
+    ticket: "Mình cưới nhau nhé!",
+    heroTagline: "Từ hai người lạ thành người thương, từ người thương thành người nhà.",
+    introTitle: "Chuyện của tụi mình",
+    introText:
+      "Có những người đi ngang qua đời nhau, và có những người ở lại. Tụi mình đã chọn ở lại — và mong ngày vui ấy có bạn cùng chứng kiến.",
+    calendarCaption: "Ngày ta về một nhà",
+    countdownTitle: "Sắp được gọi nhau là vợ chồng",
+    eventsTitle: "Hẹn bạn ở đây nhé",
+    eventsText: "Mâm cơm có thể giản dị, nhưng niềm vui sẽ trọn vẹn hơn khi có bạn.",
+    albumTitle: "Thương nhau từ những điều nhỏ xíu",
+    rsvpTitle: "Bạn sẽ đến chứ?",
+    rsvpText: "Một cái gật đầu của bạn giúp nhà mình chuẩn bị chu đáo hơn — từ chỗ ngồi đến phần cơm.",
+    wishTitle: "Gửi đôi lời thương",
+    wishText: "Lời chúc của bạn sẽ được tụi mình giữ lại, đọc lại vào mỗi dịp kỷ niệm.",
+    giftTitle: "Hộp mừng hạnh phúc",
+    giftText:
+      "Với những người thân yêu ở xa, chưa thể đến chung vui, hoặc muốn gửi quà mừng thuận tiện hơn, tụi mình xin phép để lại thông tin bên dưới.",
+    thanksTitle: "Cảm ơn bạn!",
+    thanksText:
+      "Sự hiện diện của quý khách là niềm vinh hạnh cho gia đình chúng tôi. Cảm ơn bạn đã dành tình cảm và thời gian quý giá để cùng chia sẻ niềm hạnh phúc trong ngày trọng đại này.",
+    signOff: "Hẹn gặp bạn — nhớ đến sớm, ăn thật no và cười thật nhiều nhé!",
+  },
+
   // Các lễ — thêm bớt tuỳ ý. mapUrl: dán link Google Maps để nút "Xem bản đồ" chỉ đúng vị trí
   // (để "" thì tìm theo address)
   events: [

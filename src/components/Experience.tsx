@@ -86,11 +86,14 @@ export default function Experience({
             <div>
               <p className="ticket-eyebrow">Save our date</p>
               <p className="ticket-date">{dateDot}</p>
-              <p className="script ticket-script">We&apos;re getting married!</p>
+              <p className="script ticket-script">{wedding.copy.ticket}</p>
             </div>
           </div>
           <div className="envelope">
             <div className="env-flap" />
+            <span className="wax-seal" aria-hidden>
+              囍
+            </span>
             <p className="script env-mono">
               {initial(wedding.groom.shortName)}
               <span>&</span>
