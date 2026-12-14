@@ -49,7 +49,7 @@ export default function Invitation({ guest }: { guest: Guest | null }) {
           <Photo src={wedding.images.calendar} alt="Khoảnh khắc" />
           <figcaption className="script">{copy.calendarCaption}</figcaption>
         </figure>
-        <Calendar date={wedding.weddingDate} />
+        <Calendar date={wedding.weddingDate} highlights={wedding.events.map((ev) => ev.date)} />
       </section>
 
       {/* LỜI MỜI */}
