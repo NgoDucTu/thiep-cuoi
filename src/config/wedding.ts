@@ -40,7 +40,7 @@ export const wedding = {
     heroTagline:
       "Từ hai người lạ thành người thương, từ người thương thành người nhà.",
     calendarCaption: "Ngày ta về một nhà",
-    countdownTitle: "Sắp được gọi nhau là vợ chồng",
+    countdownTitle: "Đếm từng ngày, đợi ngày chung đôi",
     eventsTitle: "Hẹn bạn ở đây nhé",
     eventsText:
       "Mâm cơm có thể giản dị, nhưng niềm vui sẽ trọn vẹn hơn khi có bạn.",
