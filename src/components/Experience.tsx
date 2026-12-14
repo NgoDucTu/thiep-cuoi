@@ -2,6 +2,12 @@
 
 import { useEffect, useRef, useState } from "react";
 import { wedding } from "@/config/wedding";
+import { parseDate } from "@/lib/format";
+import Photo from "./Photo";
+
+const initial = (name: string) => name.trim().split(" ").pop()?.[0] ?? "";
+const { d, m, y } = parseDate(wedding.weddingDate);
+const dateDot = `${String(d).padStart(2, "0")}.${String(m).padStart(2, "0")}.${y}`;
 
 /* Bìa thiệp + nhạc nền + hoa rơi + hiệu ứng hiện dần khi cuộn */
 export default function Experience({
@@ -65,15 +71,36 @@ export default function Experience({
   return (
     <>
       <div className={`cover ${opened ? "cover-open" : ""}`} aria-hidden={opened}>
-        <div className="cover-card">
-          <p className="eyebrow">Thiệp mời cưới</p>
-          <h1 className="script cover-names">
-            {wedding.groom.shortName}
-            <br />
-            <span className="amp">&</span> {wedding.bride.shortName}
-          </h1>
+        <div className="envelope-wrap">
+          <div className="env-photos">
+            {wedding.images.envelope.map((src, i) => (
+              <figure key={src} className={`polaroid env-photo env-photo-${i + 1}`}>
+                <Photo src={src} alt="" />
+              </figure>
+            ))}
+          </div>
+          <div className="ticket">
+            <span className="ticket-stub">
+              {wedding.groom.shortName.split(" ").pop()} - {wedding.bride.shortName.split(" ").pop()}
+            </span>
+            <div>
+              <p className="ticket-eyebrow">Save our date</p>
+              <p className="ticket-date">{dateDot}</p>
+              <p className="script ticket-script">We&apos;re getting married!</p>
+            </div>
+          </div>
+          <div className="envelope">
+            <div className="env-flap" />
+            <p className="script env-mono">
+              {initial(wedding.groom.shortName)}
+              <span>&</span>
+              {initial(wedding.bride.shortName)}
+            </p>
+          </div>
+        </div>
+        <div className="cover-text">
           <p className="cover-invite">Trân trọng kính mời</p>
-          <p className="cover-guest">{guestName ?? "Bạn và người thương"}</p>
+          <p className="script cover-guest">{guestName ?? "Quý khách"}</p>
           <button className="btn" onClick={open}>
             Mở thiệp
           </button>

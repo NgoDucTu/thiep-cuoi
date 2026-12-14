@@ -24,12 +24,13 @@ async function loadBackground() {
   const src = wedding.images.og;
   if (!src) return null;
   if (src.startsWith("http")) return src;
+  const ext = path.extname(src).slice(1).replace("jpg", "jpeg");
   try {
     const buf = await readFile(path.join(process.cwd(), "public", src));
-    const ext = path.extname(src).slice(1).replace("jpg", "jpeg");
     return `data:image/${ext};base64,${buf.toString("base64")}`;
   } catch {
-    return null;
+    // Trên Vercel thư mục public không nằm cạnh function → lấy ảnh qua URL của web
+    return `${wedding.siteUrl}${src}`;
   }
 }
 
@@ -59,8 +60,8 @@ export async function renderOg(guestName: string | null) {
           flexDirection: "column",
           alignItems: "center",
           justifyContent: "center",
-          background: "linear-gradient(135deg, #f7f1ea 0%, #ead9c6 100%)",
-          color: "#5a4636",
+          background: "linear-gradient(160deg, #7a1222 0%, #560b17 100%)",
+          color: "#fff",
           position: "relative",
         }}
       >
@@ -71,7 +72,7 @@ export async function renderOg(guestName: string | null) {
             alt=""
             width={1200}
             height={630}
-            style={{ position: "absolute", top: 0, left: 0, objectFit: "cover", opacity: 0.35 }}
+            style={{ position: "absolute", top: 0, left: 0, objectFit: "cover", opacity: 0.3 }}
           />
         )}
         <div
@@ -81,19 +82,19 @@ export async function renderOg(guestName: string | null) {
             left: 28,
             right: 28,
             bottom: 28,
-            border: "2px solid #b8936a",
+            border: "2px solid #e8cfa8",
             borderRadius: 24,
             display: "flex",
           }}
         />
-        <div style={{ fontFamily: "Serif", fontSize: 30, letterSpacing: 6, color: "#9a7652", display: "flex" }}>
+        <div style={{ fontFamily: "Serif", fontSize: 30, letterSpacing: 6, color: "#f4dfc4", display: "flex" }}>
           LỄ THÀNH HÔN
         </div>
-        <div style={{ fontFamily: "Script", fontSize: script ? 130 : 90, color: "#8b5e3c", margin: "10px 0", display: "flex" }}>
+        <div style={{ fontFamily: "Script", fontSize: script ? 130 : 90, color: "#fff", margin: "10px 0", display: "flex" }}>
           {names}
         </div>
         <div style={{ fontFamily: "Serif", fontSize: 40, display: "flex" }}>{invite}</div>
-        <div style={{ fontFamily: "Serif", fontSize: 30, marginTop: 18, color: "#9a7652", display: "flex" }}>
+        <div style={{ fontFamily: "Serif", fontSize: 30, marginTop: 18, color: "#f4dfc4", display: "flex" }}>
           {date}
         </div>
       </div>
