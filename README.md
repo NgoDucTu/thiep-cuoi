@@ -27,7 +27,7 @@ Next.js 16 + Vercel (Hobby) + Google Sheets. Không có DB, free 100%.
 
 ## Chạy local
 
-```bash
+https://thiepcuoionlineminhanh.com/yenthanhgiangnam28112026
 cp .env.example .env.local   # điền GOOGLE_SCRIPT_URL
 npm install
 npm run dev

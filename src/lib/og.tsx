@@ -40,7 +40,7 @@ export async function renderOg(guestName: string | null) {
   const date = formatDateVi(wedding.weddingDate);
 
   const [script, serif, bg] = await Promise.all([
-    loadFont("Great+Vibes", names),
+    loadFont("Dancing+Script:wght@600", names),
     loadFont("Playfair+Display", invite + date + "Lễ Thành Hôn"),
     loadBackground(),
   ]);

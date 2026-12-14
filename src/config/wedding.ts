@@ -5,12 +5,13 @@
 // =====================================================================
 
 export const wedding = {
-  siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://ductu-thanhhai.vercel.app",
+  siteUrl:
+    process.env.NEXT_PUBLIC_SITE_URL || "https://ductu-thanhhai.vercel.app",
 
   groom: {
     shortName: "Đức Tú",
     fullName: "Ngô Đức Tú",
-    father: "Ông Ngô Văn Thuần",
+    father: "Ông Ngô Văn Thuấn",
     mother: "Bà Dương Thị Luỹ",
     address: "Số 75 Đường 35, Thôn Phú Thượng, Xã Kim Anh, TP. Hà Nội",
     photo: "/images/groom.webp",
@@ -36,16 +37,20 @@ export const wedding = {
   // Câu chữ trên thiệp — sửa thoải mái
   copy: {
     ticket: "Mình cưới nhau nhé!",
-    heroTagline: "Từ hai người lạ thành người thương, từ người thương thành người nhà.",
+    heroTagline:
+      "Từ hai người lạ thành người thương, từ người thương thành người nhà.",
     calendarCaption: "Ngày ta về một nhà",
     countdownTitle: "Sắp được gọi nhau là vợ chồng",
     eventsTitle: "Hẹn bạn ở đây nhé",
-    eventsText: "Mâm cơm có thể giản dị, nhưng niềm vui sẽ trọn vẹn hơn khi có bạn.",
+    eventsText:
+      "Mâm cơm có thể giản dị, nhưng niềm vui sẽ trọn vẹn hơn khi có bạn.",
     albumTitle: "Thương nhau từ những điều nhỏ xíu",
     rsvpTitle: "Bạn sẽ đến chứ?",
-    rsvpText: "Một cái gật đầu của bạn giúp nhà mình chuẩn bị chu đáo hơn — từ chỗ ngồi đến phần cơm.",
+    rsvpText:
+      "Một cái gật đầu của bạn giúp nhà mình chuẩn bị chu đáo hơn — từ chỗ ngồi đến phần cơm.",
     wishTitle: "Gửi đôi lời thương",
-    wishText: "Lời chúc của bạn sẽ được tụi mình giữ lại, đọc lại vào mỗi dịp kỷ niệm.",
+    wishText:
+      "Lời chúc của bạn sẽ được tụi mình giữ lại, đọc lại vào mỗi dịp kỷ niệm.",
     thanksTitle: "Cảm ơn bạn!",
     thanksText:
       "Sự hiện diện của quý khách là niềm vinh hạnh cho gia đình chúng tôi. Cảm ơn bạn đã dành tình cảm và thời gian quý giá để cùng chia sẻ niềm hạnh phúc trong ngày trọng đại này.",
@@ -63,7 +68,8 @@ export const wedding = {
       lunar: "Tức ngày 18 tháng 11 năm Bính Ngọ",
       place: "Tư gia nhà gái",
       address: "Số 6 Trung Lương, Hiền Lương, Nội Bài, TP. Hà Nội",
-      mapUrl: "https://www.google.com/maps/search/?api=1&query=21.254768,105.7896273",
+      mapUrl:
+        "https://www.google.com/maps/search/?api=1&query=21.254768,105.7896273",
     },
     {
       title: "Bữa Cơm Thân Mật",
@@ -73,7 +79,8 @@ export const wedding = {
       lunar: "Tức ngày 18 tháng 11 năm Bính Ngọ",
       place: "Tư gia nhà trai",
       address: "Số 75 Đường 35, Thôn Phú Thượng, Xã Kim Anh, TP. Hà Nội",
-      mapUrl: "https://www.google.com/maps/search/?api=1&query=21.271327,105.792031",
+      mapUrl:
+        "https://www.google.com/maps/search/?api=1&query=21.271327,105.792031",
     },
     {
       title: "Lễ Vu Quy",
@@ -83,7 +90,8 @@ export const wedding = {
       lunar: "Tức ngày 19 tháng 11 năm Bính Ngọ",
       place: "Tư gia nhà gái",
       address: "Số 6 Trung Lương, Hiền Lương, Nội Bài, TP. Hà Nội",
-      mapUrl: "https://www.google.com/maps/search/?api=1&query=21.254768,105.7896273",
+      mapUrl:
+        "https://www.google.com/maps/search/?api=1&query=21.254768,105.7896273",
     },
     {
       title: "Lễ Thành Hôn",
@@ -93,7 +101,8 @@ export const wedding = {
       lunar: "Tức ngày 19 tháng 11 năm Bính Ngọ",
       place: "Tư gia nhà trai",
       address: "Số 75 Đường 35, Thôn Phú Thượng, Xã Kim Anh, TP. Hà Nội",
-      mapUrl: "https://www.google.com/maps/search/?api=1&query=21.271327,105.792031",
+      mapUrl:
+        "https://www.google.com/maps/search/?api=1&query=21.271327,105.792031",
     },
   ],
   images: {
@@ -102,10 +111,18 @@ export const wedding = {
     calendar: "/images/calendar.webp", // ảnh polaroid cạnh lịch
     og: "/images/og.jpg", // ảnh nền preview Zalo/Facebook (1200x630)
     gallery: [
-      "/images/g01.webp", "/images/g02.webp", "/images/g03.webp",
-      "/images/g04.webp", "/images/g05.webp", "/images/g06.webp",
-      "/images/g07.webp", "/images/g08.webp", "/images/g09.webp",
-      "/images/g10.webp", "/images/g11.webp", "/images/g12.webp",
+      "/images/g01.webp",
+      "/images/g02.webp",
+      "/images/g03.webp",
+      "/images/g04.webp",
+      "/images/g05.webp",
+      "/images/g06.webp",
+      "/images/g07.webp",
+      "/images/g08.webp",
+      "/images/g09.webp",
+      "/images/g10.webp",
+      "/images/g11.webp",
+      "/images/g12.webp",
     ], // ảnh thứ 1, 4, 7, 10... hiện khổ ngang rộng
   },
 

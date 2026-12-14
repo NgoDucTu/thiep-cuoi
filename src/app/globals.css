@@ -324,3 +324,32 @@ img { display: block; max-width: 100%; }
 .footer-names { font-size: 2.6rem; line-height: 1; }
 .footer .amp { color: #e9cf9c; }
 .credit { margin-top: 2rem; font-size: 0.62rem; opacity: 0.55; }
+
+/* =================== Dễ đọc hơn: font & độ tương phản =================== */
+:root { --script: "Dancing Script", cursive; --muted: #75594f; }
+body { font-weight: 400; }
+.script { font-weight: 600; }
+/* Tiêu đề dài → chữ in nghiêng, dễ đọc dấu tiếng Việt */
+.sec-title, .event-title, .quote, .cal-title, .ticket-script, .polaroid figcaption {
+  font-family: var(--serif); font-style: italic; font-weight: 500; letter-spacing: 0.01em;
+}
+.sec-title { font-size: 1.7rem; line-height: 1.3; text-wrap: balance; }
+.sec-text, .intro-tagline, .footer-text, .event-addr { text-wrap: pretty; }
+.event-title { font-size: 1.7rem; line-height: 1.25; }
+.quote { font-size: 1.3rem; }
+.cal-title { font-size: 1.25rem; }
+.ticket-script { font-size: 0.95rem; }
+.polaroid figcaption { font-size: 0.95rem; padding: 0.35rem 0 0.5rem; color: var(--red); }
+.cal-photo figcaption { font-size: 0.8rem; }
+.hero .names { font-size: 3rem; }
+.footer-names { font-size: 2.4rem; }
+.invite-guest { font-size: 2.1rem; }
+.cover-guest { font-size: 2.1rem; }
+.sec-text, .footer-text, .intro-tagline { font-size: 1rem; }
+.families { font-size: 0.92rem; }
+.families .addr { font-size: 0.85rem; }
+.caps { font-size: 0.82rem; letter-spacing: 0.06em; }
+.event-addr, .event-lunar { font-size: 0.85rem; }
+.cal-dow { font-size: 0.55rem; }
+.cal-day { font-size: 0.8rem; }
+.form input, .form select, .form textarea { font-size: 1rem; }
