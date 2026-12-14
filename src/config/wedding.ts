@@ -13,7 +13,7 @@ export const wedding = {
     fullName: "Ngô Đức Tú",
     father: "Ông Ngô Văn Thuấn",
     mother: "Bà Dương Thị Luỹ",
-    address: "Số 75 Đường 35, Thôn Phú Thượng, Xã Kim Anh, TP. Hà Nội",
+    address: "Số 75 Đường 35, Thôn Phú Thượng, Xã Kim Anh, TP.\u00a0Hà\u00a0Nội",
     photo: "/images/groom.webp",
     intro: "",
   },
@@ -23,7 +23,7 @@ export const wedding = {
     fullName: "Nguyễn Thị Thanh Hải",
     father: "Ông Nguyễn Văn Cận",
     mother: "Bà Nguyễn Thị Toan",
-    address: "Số 6 Trung Lương, Hiền Lương, Nội Bài, TP. Hà Nội",
+    address: "Số 6 Trung Lương, Hiền Lương, Nội Bài, TP.\u00a0Hà\u00a0Nội",
     photo: "/images/bride.webp",
     intro: "",
   },
@@ -67,7 +67,7 @@ export const wedding = {
       date: "2026-12-26",
       lunar: "Tức ngày 18 tháng 11 năm Bính Ngọ",
       place: "Tư gia nhà trai",
-      address: "Số 75 Đường 35, Thôn Phú Thượng, Xã Kim Anh, TP. Hà Nội",
+      address: "Số 75 Đường 35, Thôn Phú Thượng, Xã Kim Anh, TP.\u00a0Hà\u00a0Nội",
       mapUrl:
         "https://www.google.com/maps/search/?api=1&query=21.271327,105.792031",
     },
@@ -78,7 +78,7 @@ export const wedding = {
       date: "2026-12-26",
       lunar: "Tức ngày 18 tháng 11 năm Bính Ngọ",
       place: "Tư gia nhà gái",
-      address: "Số 6 Trung Lương, Hiền Lương, Nội Bài, TP. Hà Nội",
+      address: "Số 6 Trung Lương, Hiền Lương, Nội Bài, TP.\u00a0Hà\u00a0Nội",
       mapUrl:
         "https://www.google.com/maps/search/?api=1&query=21.254768,105.7896273",
     },
@@ -89,7 +89,7 @@ export const wedding = {
       date: "2026-12-27",
       lunar: "Tức ngày 19 tháng 11 năm Bính Ngọ",
       place: "Tư gia nhà gái",
-      address: "Số 6 Trung Lương, Hiền Lương, Nội Bài, TP. Hà Nội",
+      address: "Số 6 Trung Lương, Hiền Lương, Nội Bài, TP.\u00a0Hà\u00a0Nội",
       mapUrl:
         "https://www.google.com/maps/search/?api=1&query=21.254768,105.7896273",
     },
@@ -100,7 +100,7 @@ export const wedding = {
       date: "2026-12-27",
       lunar: "Tức ngày 19 tháng 11 năm Bính Ngọ",
       place: "Tư gia nhà trai",
-      address: "Số 75 Đường 35, Thôn Phú Thượng, Xã Kim Anh, TP. Hà Nội",
+      address: "Số 75 Đường 35, Thôn Phú Thượng, Xã Kim Anh, TP.\u00a0Hà\u00a0Nội",
       mapUrl:
         "https://www.google.com/maps/search/?api=1&query=21.271327,105.792031",
     },
