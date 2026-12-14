@@ -59,9 +59,9 @@ export default function Invitation({ guest }: { guest: Guest | null }) {
         <p className="script invite-guest">{guest?.name ?? "Quý khách"}</p>
         <p className="caps">Dành thời gian quý giá đến tham dự lễ cưới</p>
         <h2 className="couple-names">
-          <span>{groom.shortName}</span>
-          <span className="script amp-big">&</span>
-          <span>{bride.shortName}</span>
+          <span className="script">{groom.shortName}</span>
+          <span className="amp-line">&</span>
+          <span className="script">{bride.shortName}</span>
         </h2>
 
         <div className="couple-photos">

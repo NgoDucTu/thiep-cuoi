@@ -353,3 +353,10 @@ body { font-weight: 400; }
 .cal-dow { font-size: 0.55rem; }
 .cal-day { font-size: 0.8rem; }
 .form input, .form select, .form textarea { font-size: 1rem; }
+
+/* Tên ở phần lời mời: chữ viết tay thanh mảnh, & vàng giữa hai gạch */
+.couple-names { text-transform: none; letter-spacing: 0; margin: 1.6rem 0 2rem; gap: 0.15rem; }
+.couple-names .script { font-size: 2.5rem; font-weight: 500; line-height: 1.15; }
+.amp-line { display: flex; align-items: center; gap: 0.7rem; font-family: var(--serif); font-style: italic; font-size: 1.2rem; color: var(--gold); }
+.amp-line::before, .amp-line::after { content: ""; width: 48px; height: 1px; background: linear-gradient(90deg, transparent, var(--gold)); }
+.amp-line::after { transform: scaleX(-1); }
