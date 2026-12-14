@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Photo from "./Photo";
+import { asset } from "@/lib/format";
 
 export default function Gallery({ images }: { images: string[] }) {
   const [idx, setIdx] = useState<number | null>(null);
@@ -36,7 +37,7 @@ export default function Gallery({ images }: { images: string[] }) {
       {idx !== null && real[idx] && (
         <div className="lightbox" onClick={() => setIdx(null)}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={real[idx]} alt="" onClick={(e) => e.stopPropagation()} />
+          <img src={asset(real[idx])} alt="" onClick={(e) => e.stopPropagation()} />
           {real.length > 1 && (
             <>
               <button

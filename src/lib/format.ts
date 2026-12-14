@@ -16,3 +16,7 @@ export const mapEmbed = (addr: string) =>
 export const mapDirections = (addr: string) =>
   `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(addr)}`;
 
+
+/** Thêm ?v=<commit> cho file trong /public — trình duyệt trong app (Zalo, Messenger) cache rất lâu */
+export const asset = (src: string) =>
+  src && src.startsWith("/") ? `${src}?v=${process.env.ASSET_VERSION}` : src;

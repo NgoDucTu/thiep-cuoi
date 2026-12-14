@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { wedding } from "@/config/wedding";
-import { parseDate } from "@/lib/format";
+import { asset, parseDate } from "@/lib/format";
 import Photo from "./Photo";
 
 const initial = (name: string) => name.trim().split(" ").pop()?.[0] ?? "";
@@ -176,7 +176,7 @@ export default function Experience({
 
       {music && (
         <>
-          <audio ref={audio} src={music} preload="metadata" playsInline />
+          <audio ref={audio} src={asset(music)} preload="metadata" playsInline />
           <button className={`music-btn ${playing ? "spin" : ""}`} onClick={toggle} aria-label="Bật/tắt nhạc">
             {playing ? "♫" : "♪"}
           </button>
