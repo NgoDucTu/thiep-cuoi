@@ -9,6 +9,18 @@ const initial = (name: string) => name.trim().split(" ").pop()?.[0] ?? "";
 const { d, m, y } = parseDate(wedding.weddingDate);
 const dateDot = `${String(d).padStart(2, "0")}.${String(m).padStart(2, "0")}.${y}`;
 
+/* Nhạc nhỏ dần lên trong 2 giây (iOS bỏ qua volume — vẫn phát bình thường) */
+function fadeIn(a: HTMLAudioElement, ms = 2000) {
+  a.volume = 0;
+  const start = performance.now();
+  const step = (now: number) => {
+    const k = Math.min(1, (now - start) / ms);
+    a.volume = k;
+    if (k < 1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
+
 /* Bìa thiệp + nhạc nền + hoa rơi + hiệu ứng hiện dần khi cuộn */
 export default function Experience({
   guestName,
@@ -52,10 +64,33 @@ export default function Experience({
     return () => io.disconnect();
   }, [opened]);
 
+  // Lặp trong đoạn [musicStart, musicEnd] để bỏ khoảng lặng đầu/cuối file
+  useEffect(() => {
+    const a = audio.current;
+    if (!a) return;
+    const onTime = () => {
+      if (a.currentTime >= wedding.musicEnd) a.currentTime = wedding.musicStart;
+    };
+    const onEnded = () => {
+      a.currentTime = wedding.musicStart;
+      a.play().catch(() => {});
+    };
+    a.addEventListener("timeupdate", onTime);
+    a.addEventListener("ended", onEnded);
+    return () => {
+      a.removeEventListener("timeupdate", onTime);
+      a.removeEventListener("ended", onEnded);
+    };
+  }, []);
+
   const open = () => {
     setOpened(true);
     // iOS chặn autoplay → chỉ phát được sau thao tác của người dùng
-    audio.current?.play().then(() => setPlaying(true)).catch(() => {});
+    const a = audio.current;
+    if (!a) return;
+    a.currentTime = wedding.musicStart;
+    fadeIn(a);
+    a.play().then(() => setPlaying(true)).catch(() => {});
   };
 
   const toggle = () => {
@@ -129,7 +164,7 @@ export default function Experience({
 
       {music && (
         <>
-          <audio ref={audio} src={music} loop preload="none" />
+          <audio ref={audio} src={music} preload="none" />
           <button className={`music-btn ${playing ? "spin" : ""}`} onClick={toggle} aria-label="Bật/tắt nhạc">
             {playing ? "♫" : "♪"}
           </button>

@@ -38,7 +38,7 @@ export const wedding = {
   copy: {
     ticket: "Mình cưới nhau nhé!",
     heroTagline:
-      "Từ hai người lạ thành người thương, từ người thương thành người nhà.",
+      "Từ người lạ thành người thương, từ người thương thành người nhà.",
     calendarCaption: "Ngày ta về một nhà",
     countdownTitle: "Đếm từng ngày, đợi ngày chung đôi",
     eventsTitle: "Hẹn bạn ở đây nhé",
@@ -127,6 +127,9 @@ export const wedding = {
   },
 
   music: "/music/canon-in-d.mp3",
+  // Cắt khoảng lặng: phát từ giây musicStart, tới musicEnd thì quay lại musicStart (lặp liền mạch)
+  musicStart: 3.8,
+  musicEnd: 193.5,
   // Bản quyền CC BY-SA 4.0 — bắt buộc ghi nguồn (hiện ở cuối thiệp)
   musicCredit: "Nhạc nền: Canon in D (Pachelbel) — guitar: Aitua, CC BY-SA 4.0",
 };
