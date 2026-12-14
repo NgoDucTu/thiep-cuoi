@@ -40,7 +40,17 @@ export default function Invitation({ guest }: { guest: Guest | null }) {
 
       {/* CÂU CHUYỆN */}
       <section className="intro reveal">
-        <p className="intro-tagline">“{copy.heroTagline}”</p>
+        <span className="intro-mark" aria-hidden>
+          “
+        </span>
+        <p className="intro-tagline">
+          {copy.heroTagline.split(", ").map((line, i, arr) => (
+            <span key={i}>
+              {line}
+              {i < arr.length - 1 ? "," : ""}
+            </span>
+          ))}
+        </p>
       </section>
 
       {/* LỊCH */}
