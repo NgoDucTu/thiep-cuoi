@@ -11,14 +11,18 @@ const dateDot = `${String(d).padStart(2, "0")}.${String(m).padStart(2, "0")}.${y
 
 /* Nhạc nhỏ dần lên trong 2 giây (iOS bỏ qua volume — vẫn phát bình thường) */
 function fadeIn(a: HTMLAudioElement, ms = 2000) {
-  a.volume = 0;
-  const start = performance.now();
-  const step = (now: number) => {
-    const k = Math.min(1, (now - start) / ms);
-    a.volume = k;
-    if (k < 1) requestAnimationFrame(step);
+  const setVol = (v: number) => {
+    try {
+      a.volume = v;
+    } catch {}
   };
-  requestAnimationFrame(step);
+  setVol(0);
+  const start = Date.now();
+  const t = setInterval(() => {
+    const k = Math.min(1, (Date.now() - start) / ms);
+    setVol(k);
+    if (k >= 1) clearInterval(t);
+  }, 50);
 }
 
 /* Bìa thiệp + nhạc nền + hoa rơi + hiệu ứng hiện dần khi cuộn */
@@ -88,9 +92,17 @@ export default function Experience({
     // iOS chặn autoplay → chỉ phát được sau thao tác của người dùng
     const a = audio.current;
     if (!a) return;
-    a.currentTime = wedding.musicStart;
-    fadeIn(a);
+    // 1) Gọi play() NGAY trong cú chạm — iOS/Zalo chỉ cho phát khi gọi đồng bộ trong thao tác người dùng
     a.play().then(() => setPlaying(true)).catch(() => {});
+    // 2) Tua bỏ khoảng lặng đầu khi file đã có metadata (tua sớm hơn có thể lỗi trên Safari)
+    const seek = () => {
+      try {
+        if (a.currentTime < wedding.musicStart) a.currentTime = wedding.musicStart;
+      } catch {}
+    };
+    if (a.readyState >= 1) seek();
+    else a.addEventListener("loadedmetadata", seek, { once: true });
+    fadeIn(a);
   };
 
   const toggle = () => {
@@ -164,7 +176,7 @@ export default function Experience({
 
       {music && (
         <>
-          <audio ref={audio} src={music} preload="none" />
+          <audio ref={audio} src={music} preload="metadata" playsInline />
           <button className={`music-btn ${playing ? "spin" : ""}`} onClick={toggle} aria-label="Bật/tắt nhạc">
             {playing ? "♫" : "♪"}
           </button>
