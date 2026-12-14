@@ -112,7 +112,7 @@ export default function Invitation({ guest }: { guest: Guest | null }) {
         <h3 className="title">Buổi tiệc chung vui</h3>
         <div className="event-list">
           {wedding.events.map((ev) => (
-            <div className="event" key={ev.title + ev.date}>
+            <div className="event" key={ev.title + ev.side + ev.date}>
               <p className="event-title">{ev.title}</p>
               {ev.side && <p className="event-side">{ev.side}</p>}
               <p className="event-when">

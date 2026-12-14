@@ -38,13 +38,33 @@ export const wedding = {
   events: [
     {
       title: "Bữa Cơm Thân Mật",
+      side: "Nhà gái",
+      time: "15:30",
+      date: "2026-12-26",
+      lunar: "Tức ngày 18 tháng 11 năm Bính Ngọ",
+      place: "Tư gia nhà gái",
+      address: "Số 6 Trung Lương, Hiền Lương, Nội Bài, TP. Hà Nội",
+      mapUrl: "https://www.google.com/maps/search/?api=1&query=21.254768,105.7896273",
+    },
+    {
+      title: "Bữa Cơm Thân Mật",
       side: "Nhà trai",
       time: "15:30",
       date: "2026-12-26",
       lunar: "Tức ngày 18 tháng 11 năm Bính Ngọ",
       place: "Tư gia nhà trai",
       address: "Số 75 Đường 35, Thôn Phú Thượng, Xã Kim Anh, TP. Hà Nội",
-      mapUrl: "",
+      mapUrl: "https://www.google.com/maps/search/?api=1&query=21.271327,105.792031",
+    },
+    {
+      title: "Lễ Vu Quy",
+      side: "Nhà gái",
+      time: "09:30",
+      date: "2026-12-27",
+      lunar: "Tức ngày 19 tháng 11 năm Bính Ngọ",
+      place: "Tư gia nhà gái",
+      address: "Số 6 Trung Lương, Hiền Lương, Nội Bài, TP. Hà Nội",
+      mapUrl: "https://www.google.com/maps/search/?api=1&query=21.254768,105.7896273",
     },
     {
       title: "Lễ Thành Hôn",
@@ -54,7 +74,7 @@ export const wedding = {
       lunar: "Tức ngày 19 tháng 11 năm Bính Ngọ",
       place: "Tư gia nhà trai",
       address: "Số 75 Đường 35, Thôn Phú Thượng, Xã Kim Anh, TP. Hà Nội",
-      mapUrl: "",
+      mapUrl: "https://www.google.com/maps/search/?api=1&query=21.271327,105.792031",
     },
   ],
   images: {
