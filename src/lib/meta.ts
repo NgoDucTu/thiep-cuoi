@@ -23,7 +23,8 @@ export function shareMetadata(guestName: string | null, path: string): Metadata 
     alternates: { canonical: path },
     openGraph: { title, description, url: path, siteName, type: "website", locale: "vi_VN" },
     twitter: { card: "summary_large_image", title, description },
-    // Link riêng có tên khách → không cho Google lập chỉ mục
-    robots: guestName ? { index: false, follow: false } : { index: true, follow: true },
+    // Link riêng có tên khách → chỉ chặn máy tìm kiếm (Google, Bing). Không dùng thẻ "robots" chung:
+    // bot Facebook/Zalo cũng đọc thẻ đó và từ chối lấy ảnh/tiêu đề xem trước (Facebook báo 403).
+    ...(guestName && { other: { googlebot: "noindex, nofollow", bingbot: "noindex, nofollow" } }),
   };
 }

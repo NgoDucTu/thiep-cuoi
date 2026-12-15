@@ -15,7 +15,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const guest = await getGuest((await params).slug);
-  if (!guest) return { robots: { index: false } };
+  if (!guest) return {};
   return shareMetadata(guest.name, `/${guest.slug}`);
 }
 
