@@ -1,16 +1,11 @@
 import type { Metadata, Viewport } from "next";
 import { wedding } from "@/config/wedding";
-import { formatDateVi } from "@/lib/format";
+import { shareMetadata } from "@/lib/meta";
 import "./globals.css";
-
-const title = `Thiệp cưới ${wedding.groom.shortName} & ${wedding.bride.shortName}`;
-const description = `Trân trọng kính mời bạn tới dự lễ cưới của chúng mình — ${formatDateVi(wedding.weddingDate)}`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(wedding.siteUrl),
-  title,
-  description,
-  openGraph: { title, description, type: "website", locale: "vi_VN" },
+  ...shareMetadata(null, "/"),
 };
 
 export const viewport: Viewport = { themeColor: "#7a1222" };

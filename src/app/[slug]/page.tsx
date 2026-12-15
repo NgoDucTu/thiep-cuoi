@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Invitation from "@/components/Invitation";
 import { getGuest } from "@/config/guests";
-import { wedding } from "@/config/wedding";
+import { shareMetadata } from "@/lib/meta";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -15,9 +15,8 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const guest = await getGuest((await params).slug);
-  if (!guest) return {};
-  const title = `Kính mời ${guest.name} — Thiệp cưới ${wedding.groom.shortName} & ${wedding.bride.shortName}`;
-  return { title, openGraph: { title } };
+  if (!guest) return { robots: { index: false } };
+  return shareMetadata(guest.name, `/${guest.slug}`);
 }
 
 export default async function GuestPage({ params }: Props) {
