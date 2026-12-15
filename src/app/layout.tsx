@@ -23,7 +23,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
         <link
           rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,500&family=Be+Vietnam+Pro:wght@400;500&display=swap&subset=vietnamese"
+          href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,500&family=Be+Vietnam+Pro:wght@400;500;600&display=swap&subset=vietnamese"
         />
       </head>
       <body>{children}</body>

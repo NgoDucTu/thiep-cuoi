@@ -12,7 +12,7 @@
   --line: #ead7c6;
   --gold-grad: linear-gradient(135deg, #e9cf9c 0%, #c4a06a 45%, #9b7440 100%);
   --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .2 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-  --script: "Great Vibes", cursive;
+  /* Chỉ 2 font: Playfair Display (chính — tên, tiêu đề, số) + Be Vietnam Pro (phụ — nội dung) */
   --serif: "Playfair Display", Georgia, serif;
   --sans: "Be Vietnam Pro", system-ui, sans-serif;
 }
@@ -30,8 +30,8 @@ body {
 main { max-width: 520px; margin: 0 auto; background-color: var(--paper); background-image: var(--grain); box-shadow: 0 0 50px rgba(86, 11, 23, 0.12); overflow: hidden; }
 img { display: block; max-width: 100%; }
 
-.script { font-family: var(--script); font-weight: 400; color: var(--red); line-height: 1.15; }
-.amp { font-family: var(--script); color: var(--gold); margin: 0 0.2em; font-size: 0.8em; }
+.script { font-family: var(--serif); font-style: italic; font-weight: 500; color: var(--red); line-height: 1.15; }
+.amp { font-family: var(--serif); font-style: italic; color: var(--gold); margin: 0 0.2em; font-size: 0.8em; }
 .eyebrow { font-family: var(--serif); text-transform: uppercase; letter-spacing: 0.3em; font-size: 0.72rem; color: var(--gold); }
 .caps { font-family: var(--serif); text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.8rem; color: var(--ink); }
 .caps.small { font-size: 0.7rem; line-height: 1.7; color: var(--muted); max-width: 400px; margin: 0 auto 1rem; }
@@ -289,7 +289,7 @@ img { display: block; max-width: 100%; }
 }
 .cd-num { font-family: var(--serif); font-size: 1.7rem; line-height: 1.1; }
 .cd-label { font-size: 0.62rem; text-transform: uppercase; letter-spacing: 0.14em; color: var(--muted); }
-.quote { font-family: var(--script); font-size: 1.8rem; color: var(--red); margin-top: 1.8rem; }
+.quote { font-family: var(--serif); font-size: 1.8rem; color: var(--red); margin-top: 1.8rem; }
 
 /* Sự kiện */
 .event {
@@ -326,9 +326,8 @@ img { display: block; max-width: 100%; }
 .credit { margin-top: 2rem; font-size: 0.62rem; opacity: 0.55; }
 
 /* =================== Dễ đọc hơn: font & độ tương phản =================== */
-:root { --script: "Dancing Script", cursive; --muted: #75594f; }
+:root { --muted: #75594f; }
 body { font-weight: 400; }
-.script { font-weight: 600; }
 /* Tiêu đề dài → chữ in nghiêng, dễ đọc dấu tiếng Việt */
 .sec-title, .event-title, .quote, .cal-title, .ticket-script, .polaroid figcaption {
   font-family: var(--serif); font-style: italic; font-weight: 500; letter-spacing: 0.01em;
@@ -448,3 +447,13 @@ body { font-weight: 400; }
   .stepper output { min-width: 3.6rem; font-size: 0.88rem; }
 }
 .field-label small { font-size: 0.85em; opacity: 0.75; }
+
+/* Tên khách: Playfair đứng (bản nghiêng có chữ Q uốn lượn khó nhìn) */
+.invite-guest, .cover-guest { font-style: normal; font-weight: 500; font-size: 1.9rem; letter-spacing: 0.01em; }
+
+/* Ảnh cuối album đứng một mình trên hàng rộng → hiện khổ dọc nguyên ảnh, không cắt ngang */
+.gallery-item:nth-child(3n + 1):last-child { aspect-ratio: 2 / 3; }
+
+/* Ảnh đầu trang dọc 2:3 → khung hero theo đúng tỉ lệ, không cắt mặt ở trên */
+.hero { aspect-ratio: 2 / 3; }
+.hero-bg { object-position: center top; }

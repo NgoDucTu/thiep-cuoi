@@ -39,16 +39,16 @@ export async function renderOg(guestName: string | null) {
   const invite = guestName ? `Trân trọng kính mời ${guestName}` : "Trân trọng kính mời";
   const date = formatDateVi(wedding.weddingDate);
 
-  const [script, serif, bg] = await Promise.all([
-    loadFont("Dancing+Script:wght@600", names),
+  const [italic, serif, bg] = await Promise.all([
+    loadFont("Playfair+Display:ital,wght@1,500", names),
     loadFont("Playfair+Display", invite + date + "Lễ Thành Hôn"),
     loadBackground(),
   ]);
 
   const fonts = [
-    script && { name: "Script", data: script, style: "normal" as const, weight: 400 as const },
+    italic && { name: "Serif", data: italic, style: "italic" as const, weight: 500 as const },
     serif && { name: "Serif", data: serif, style: "normal" as const, weight: 400 as const },
-  ].filter(Boolean) as { name: string; data: ArrayBuffer; style: "normal"; weight: 400 }[];
+  ].filter(Boolean) as { name: string; data: ArrayBuffer; style: "normal" | "italic"; weight: 400 | 500 }[];
 
   return new ImageResponse(
     (
@@ -90,7 +90,7 @@ export async function renderOg(guestName: string | null) {
         <div style={{ fontFamily: "Serif", fontSize: 30, letterSpacing: 6, color: "#f4dfc4", display: "flex" }}>
           LỄ THÀNH HÔN
         </div>
-        <div style={{ fontFamily: "Script", fontSize: script ? 130 : 90, color: "#fff", margin: "10px 0", display: "flex" }}>
+        <div style={{ fontFamily: "Serif", fontStyle: "italic", fontWeight: 500, fontSize: 110, color: "#fff", margin: "10px 0", display: "flex" }}>
           {names}
         </div>
         <div style={{ fontFamily: "Serif", fontSize: 40, display: "flex" }}>{invite}</div>

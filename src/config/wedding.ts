@@ -13,7 +13,8 @@ export const wedding = {
     fullName: "Ngô Đức Tú",
     father: "Ông Ngô Văn Thuấn",
     mother: "Bà Dương Thị Luỹ",
-    address: "Số 75 Đường 35, Thôn Phú Thượng, Xã Kim Anh, TP.\u00a0Hà\u00a0Nội",
+    address:
+      "Số 75 Đường 35, Thôn Phú Thượng, Xã Kim Anh, TP.\u00a0Hà\u00a0Nội",
     photo: "/images/groom.webp",
     intro: "",
   },
@@ -38,7 +39,7 @@ export const wedding = {
   copy: {
     ticket: "Mình cưới nhau nhé!",
     heroTagline:
-      "Từ người lạ thành người thương, từ người thương thành người nhà.",
+      "Từ bè bạn thành người thương, từ người thương thành người nhà.",
     calendarCaption: "Ngày ta về một nhà",
     countdownTitle: "Đếm từng ngày, đợi ngày chung đôi",
     eventsTitle: "Hẹn bạn ở đây nhé",
@@ -67,7 +68,8 @@ export const wedding = {
       date: "2026-12-26",
       lunar: "Tức ngày 18 tháng 11 năm Bính Ngọ",
       place: "Tư gia nhà trai",
-      address: "Số 75 Đường 35, Thôn Phú Thượng, Xã Kim Anh, TP.\u00a0Hà\u00a0Nội",
+      address:
+        "Số 75 Đường 35, Thôn Phú Thượng, Xã Kim Anh, TP.\u00a0Hà\u00a0Nội",
       mapUrl:
         "https://www.google.com/maps/search/?api=1&query=21.271327,105.792031",
     },
@@ -100,13 +102,14 @@ export const wedding = {
       date: "2026-12-27",
       lunar: "Tức ngày 19 tháng 11 năm Bính Ngọ",
       place: "Tư gia nhà trai",
-      address: "Số 75 Đường 35, Thôn Phú Thượng, Xã Kim Anh, TP.\u00a0Hà\u00a0Nội",
+      address:
+        "Số 75 Đường 35, Thôn Phú Thượng, Xã Kim Anh, TP.\u00a0Hà\u00a0Nội",
       mapUrl:
         "https://www.google.com/maps/search/?api=1&query=21.271327,105.792031",
     },
   ],
   images: {
-    cover: "/images/hero.webp", // ảnh đầu trang (ngang, hiện khung 4:5 — cắt 2 bên)
+    cover: "/images/hero-ghep.webp", // ảnh đầu trang (dọc 2:3, hiện nguyên khung)
     envelope: ["/images/envelope-1.webp", "/images/envelope-2.webp"], // 2 ảnh polaroid trên phong bì
     calendar: "/images/calendar.webp", // ảnh polaroid cạnh lịch
     og: "/images/og.jpg", // ảnh nền preview Zalo/Facebook (1200x630)
@@ -123,15 +126,16 @@ export const wedding = {
       "/images/g10.webp",
       "/images/g11.webp",
       "/images/g12.webp",
+      "/images/g13.webp", // ảnh ghép dọc — đứng cuối, hiện nguyên khổ 2:3
     ], // ảnh thứ 1, 4, 7, 10... hiện khổ ngang rộng
   },
 
-  music: "/music/canon-in-d.mp3",
+  music: "/music/bao-hy.mp3",
   // Cắt khoảng lặng: phát từ giây musicStart, tới musicEnd thì quay lại musicStart (lặp liền mạch)
-  musicStart: 3.8,
-  musicEnd: 193.5,
-  // Bản quyền CC BY-SA 4.0 — bắt buộc ghi nguồn (hiện ở cuối thiệp)
-  musicCredit: "Nhạc nền: Canon in D (Pachelbel) — guitar: Aitua, CC BY-SA 4.0",
+  musicStart: 0,
+  musicEnd: 101, // bài dài 103.2s, ~2s cuối là đoạn nhỏ dần về im lặng
+  // Dòng ghi nguồn nhạc hiện ở cuối thiệp (để "" nếu không muốn hiện)
+  musicCredit: "Nhạc nền: Báo Hỷ",
 };
 
 export type WeddingEvent = (typeof wedding.events)[number];
